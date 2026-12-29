@@ -1,0 +1,16 @@
+# Direct dependencies for the full group notebook. The original environment was not locked.
+jupyterlab
+ipykernel
+ipython
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+statsmodels
+scikit-learn
+textblob
+simplemma
+transformers
+torch
+pysentiment2
